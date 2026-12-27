@@ -30,7 +30,6 @@ jobs:
       - name: 🚀 Push Snake to output branch
         run: |
           cp dist/snake.svg /tmp/snake.svg
-          rm -rf dist
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch origin output
