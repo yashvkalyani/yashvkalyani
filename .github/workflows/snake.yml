@@ -20,7 +20,7 @@ jobs:
       - name: 🐍 Generate Snake SVG
         uses: Platane/snk@v3
         with:
-          github_user_name: Yash4305d-y
+          github_user_name: yashvkalyani
           outputs: dist/snake.svg
 
       - name: 🚀 Push Snake to output branch
