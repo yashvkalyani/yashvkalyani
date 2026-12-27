@@ -118,7 +118,7 @@
 <h2 align="center">🐍 Activity & Contributions</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Yash4305d-y/Yash4305d-y/output/activity-graph.svg?v=3" alt="Activity Graph"/>
+  <img src="https://raw.githubusercontent.com/yashvkalyani/yashvkalyani/output/activity-graph.svg?v=3" alt="Activity Graph"/>
 </p>
 
 <div align="center">
@@ -129,13 +129,13 @@
 <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZGxvbXVvcXJvYjBmNGx0eWc3dmNjbmZ0MG92bW43OG96Y2M0dnM4eiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/78XCFBGOlS6keY1Bil/giphy.gif" height="180"/>
 </td>
 <td align="center">
-<img src="https://raw.githubusercontent.com/Yash4305d-y/Yash4305d-y/output/snake.svg" height="180" alt="Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/yashvkalyani/yashvkalyani/output/snake.svg" height="180" alt="Contribution Snake"/>
 </td>
 </tr>
 </table>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Yash4305d-y&style=for-the-badge&label=Profile%20Views&color=blueviolet"/>
+<img src="https://komarev.com/ghpvc/?username=yashvkalyani&style=for-the-badge&label=Profile%20Views&color=blueviolet"/>
 
 </div>
