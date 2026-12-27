@@ -8,6 +8,10 @@ on:
       - main              # Automatically updates whenever you push to main
   workflow_dispatch:      # Allows manual trigger anytime
 
+concurrency:
+  group: output-branch
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
