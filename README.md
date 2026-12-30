@@ -93,21 +93,13 @@
 
 <div align="center">
 
-<a href="mailto:yashvinaykalyani@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail" height="45" alt="Gmail"/>
-</a>
+<a href="mailto:yashvinaykalyani@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="45" alt="Gmail"/></a>
 <img width="12"/>
-<a href="https://www.linkedin.com/in/yash-vinay-kalyani-a6799a382" target="_blank">
-  <img src="https://skillicons.dev/icons?i=linkedin" height="45" alt="LinkedIn"/>
-</a>
+<a href="https://www.linkedin.com/in/yash-vinay-kalyani-a6799a382" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" height="45" alt="LinkedIn"/></a>
 <img width="12"/>
-<a href="https://yashkalyani.vercel.app/" target="_blank">
-  <img src="apple-touch-icon.png" height="45" alt="Portfolio"/>
-</a>
+<a href="https://yashkalyani.vercel.app/" target="_blank"><img src="apple-touch-icon.png" height="45" alt="Portfolio"/></a>
 <img width="12"/>
-<a href="https://www.instagram.com/glory_22ee?igsh=NXl0Mjg5YmwzcDZ6" target="_blank">
-  <img src="https://skillicons.dev/icons?i=instagram" height="45" alt="Instagram"/>
-</a>
+<a href="https://www.instagram.com/glory_22ee?igsh=NXl0Mjg5YmwzcDZ6" target="_blank"><img src="https://skillicons.dev/icons?i=instagram" height="45" alt="Instagram"/></a>
 
 </div>
 
